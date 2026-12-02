@@ -3,6 +3,15 @@
 What changed in each release of KOY Agents, its `koy-agents` command line and its SDK. Download a version from its
 [release page](https://github.com/https-afliz-com/afliz-koy-agents-release/releases).
 
+## [1.7.0] - 2026-12-02
+
+### Added
+
+- **KOY Lab: stock research on this computer, with KOY Pro** — A new app for agents, for Vietnamese listed companies, part of KOY Pro (a trial counts): on the Free plan its card says so, agents get no stock data and no…
+- **Templates from Afliz under + New** — *+ New > Use cases* now lists ready-made departments Afliz publishes (a tab, its agents and a workflow), read at start and each time + New opens, so a new…
+- **An agent can ask to use an MCP tool that changes things, and KOY runs it only after you check the result** — Until now agents could use only the read-only tools of your MCP servers
+- **Templates from Afliz are part of KOY Pro, and shown on every plan** — *+ New > Use cases* lists every template from Afliz (Idea Check, Marketing Operations, Sales Desk, Second Opinion, Product Video, Stock Desk) on the Free…
+
 ## [1.6.4] - 2026-11-18
 
 ### Added
@@ -320,6 +329,7 @@ What changed in each release of KOY Agents, its `koy-agents` command line and it
 - **The `koy-agents` command line and the SDK** — `@koy/agents-sdk`: run agents, review their results, teach preferences, run workflows and talk to the Assistant from a terminal or from code, through the…
 - **Automatic updates** — the app checks for a new version shortly after launch and every 4 hours, downloads it in the background and offers **Restart now** or **Later** (it installs…
 
+[1.7.0]: https://github.com/https-afliz-com/afliz-koy-agents-release/releases/tag/v1.7.0
 [1.6.4]: https://github.com/https-afliz-com/afliz-koy-agents-release/releases/tag/v1.6.4
 [1.6.3]: https://github.com/https-afliz-com/afliz-koy-agents-release/releases/tag/v1.6.3
 [1.6.2]: https://github.com/https-afliz-com/afliz-koy-agents-release/releases/tag/v1.6.2
