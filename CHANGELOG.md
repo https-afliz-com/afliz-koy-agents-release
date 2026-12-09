@@ -3,6 +3,44 @@
 What changed in each release of KOY Agents, its `koy-agents` command line and its SDK. Download a version from its
 [release page](https://github.com/https-afliz-com/afliz-koy-agents-release/releases).
 
+## [2.0.0] - 2026-12-09
+
+### Added
+
+- **Use cases say how risky they are, what they need from you, and how they last tested** — A use case's agents can be *low*, *medium* or *high* risk; the card in ＋ New › Use cases says so
+- **Install a use case from a shared link** — A `koy-agents://usecase/<key>` link opens ＋ New on that use case, and nothing is added until you press Add
+- **A use case can start when a file arrives** — A department file can say `When a file arrives in <folder>` for an agent or a workflow, as the app's own trigger does
+- **YouTube without signing in to Google** — *Settings › Apps › YouTube* takes your own YouTube Data API key and your channel (@name or its address)
+- **Other YouTube channels, read-only** — An agent that uses YouTube also reads up to 4 public channels whose youtube.com addresses are in its skill, 15 videos each, with either connection
+- **App library (Settings › Apps › Library)** — Apps Afliz publishes without an app update, added only when you press *Get*; the apps built into KOY stay as they are
+- **Library apps can do more than one simple request** — An app may come with a module that KOY downloads once, checks against Afliz's signature on every use, and runs with nothing from your computer: no files, no…
+
+### Changed
+
+- **Above the Free plan's limit, the extra agents and workflows pause** — When KOY Pro ends with more than Free runs (5 agents and 2 workflows; 3 and 1 without an account), the ones past the limit stop running, by hand, on a…
+
+### Fixed
+
+- **E-invoices in a batch come with their side and the VAT already added up — by code** — KOY finds your company (the one MST on every invoice of the batch) and marks each e-invoice a SALE or a PURCHASE, so a sale is no longer booked as a purchase
+- **Proposed journal entries are checked by code, not only for balance** — Every entry in a result's Excel rows, tables or lists ("- Debit 156 Goods: 50,000,000") must balance; no account may sit on both sides of one entry; a sale…
+- **Bank statements come read by code** — A CSV statement lists each line as money IN or OUT (so "Nợ / Có" on a statement is no longer read the wrong way round), and the same amount paid twice for…
+- **KOY's VAT totals add up what's held and what isn't deductible** — so the Tax worksheet no longer sums them itself
+- **Files dropped while KOY is starting up are no longer ignored** — In KOY's first minutes, a folder's first look counts files changed since KOY started as new
+- **New files no longer wait silently behind a result you haven't checked** — When a workflow's new files are held because one of its steps waits for your check, KOY says so once — a notification, a toast and a log line — naming the…
+- **A workflow you start yourself works from its tab's files** — Value and Decide (and any workflow started by hand) now gets the newest files of the folder its tab watches — the data room — instead of starting with none
+- **Every step of a workflow started by a file reads the file itself** — Before, only the first step got the files dropped in the folder — in Accounting, the Map card — and the Bookkeeper, Bank Reconciliation, Adjusting Entries…
+- **Vietnamese e-invoices come with what KOY checked, before a model reads them** — seller and buyer with their MST, the seller's MST against its check digit, how it was paid (cash or bank transfer), and whether the amounts add up and the…
+- **A workflow whose first card is in other workflows too ran only that card** — An agent keeps one list of hand-offs for all its workflows, so a map card shared by several (the M&A Desk's Deal Map is in four) handed off only to the step…
+- **Use case agents no longer make results up when they have nothing to work from** — Found in real runs of the departments with the example maps: *Contract First Pass* reviewed a contract that was never given (now it says there is no…
+- **An agent whose skill you changed no longer repeats its old report** — Each run shows the agent its previous report; after a skill change it copied that report instead of following the new skill
+- **An agent with Google Drive, Docs, Sheets or Slides that isn't connected is told it read nothing** — and not to describe documents it wasn't given
+- **Agents get the dates 7, 30, 45 and 90 days from today** — with today's date, so "due in the next 45 days" is a comparison of dates
+- **An agent set to Afliz AI Router runs on it** — KOY AI Router used to move such an agent to Claude Code or another provider of yours whenever it scored higher
+- **KOY Pro ends on its licence's date also when the app stays open offline** — Until now the date was checked only at start and after a renewal, so an app left open without a connection kept KOY Pro
+- Your account counts this computer once on **Devices & licences**, however often you sign in, update or reinstall, and together with KOY IDE 2 on it: signing…
+- **Subtitle files are read when they arrive in a watched folder** — An agent or workflow that runs *When a file arrives* now gets the text of .srt and .vtt files, with their times, instead of only their names
+- **News feeds give the article's address** — For Atom feeds whose items have both an id and a link, agents got the id
+
 ## [1.7.0] - 2026-12-02
 
 ### Added
@@ -329,6 +367,7 @@ What changed in each release of KOY Agents, its `koy-agents` command line and it
 - **The `koy-agents` command line and the SDK** — `@koy/agents-sdk`: run agents, review their results, teach preferences, run workflows and talk to the Assistant from a terminal or from code, through the…
 - **Automatic updates** — the app checks for a new version shortly after launch and every 4 hours, downloads it in the background and offers **Restart now** or **Later** (it installs…
 
+[2.0.0]: https://github.com/https-afliz-com/afliz-koy-agents-release/releases/tag/v2.0.0
 [1.7.0]: https://github.com/https-afliz-com/afliz-koy-agents-release/releases/tag/v1.7.0
 [1.6.4]: https://github.com/https-afliz-com/afliz-koy-agents-release/releases/tag/v1.6.4
 [1.6.3]: https://github.com/https-afliz-com/afliz-koy-agents-release/releases/tag/v1.6.3
