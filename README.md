@@ -15,10 +15,10 @@ Get the [latest release](https://github.com/https-afliz-com/afliz-koy-agents-rel
 | macOS (Apple silicon) | `KOY-Agents-<version>-arm64.dmg` |
 | macOS (Intel) | `KOY-Agents-<version>-x64.dmg` |
 | Windows | `KOY-Agents-<version>-x64-setup.exe` (or `.msi`) |
-| Linux | `KOY-Agents-<version>-x64.AppImage`, `.deb` or `.rpm` |
 
-Install on macOS by dragging KOY Agents into **Applications**. On Linux, keep the AppImage in a folder you can write
-to, e.g. `~/Applications`.
+Install on macOS by dragging KOY Agents into **Applications**. Linux packages aren't part of the current releases.
+
+Installing it on a team's computers (silent install, network addresses, updates, backup): [DEPLOYMENT.md](DEPLOYMENT.md).
 
 Release notes for each version are on its release page and in [CHANGELOG.md](CHANGELOG.md).
 
