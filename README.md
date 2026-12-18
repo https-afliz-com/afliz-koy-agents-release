@@ -20,6 +20,11 @@ Install on macOS by dragging KOY Agents into **Applications**. Linux packages ar
 
 Installing it on a team's computers (silent install, network addresses, updates, backup): [DEPLOYMENT.md](DEPLOYMENT.md).
 
+## Source
+
+[core/](core) holds KOY Agents Core, the logic behind the app: how an agent runs, what waits for your approval,
+and what it learns from your reviews. Read it, test it, and report problems as [core/SECURITY.md](core/SECURITY.md) says.
+
 Release notes for each version are on its release page and in [CHANGELOG.md](CHANGELOG.md).
 
 ## Command line and SDK
